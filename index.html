@@ -11,6 +11,11 @@
    --bg = background pattern, --fl = flower, #seal = wax seal image
    Later rules override earlier ones, so edit the LAST match. */
 /* --- Base colours and layout --- */
+  img {
+    object-fit: cover !important;
+    object-position: center top !important; /* keeps faces visible */
+  }
+  
 :root{--ivory:#f0eee8;--leaf:#6b5a45;--sage:#c4b49a;--gold:#9c8261;--ink:#4d453a}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font:300 16px/1.55 Jost,sans-serif;color:var(--ink);background:var(--ivory);text-align:center}
